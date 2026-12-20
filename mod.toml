@@ -1,0 +1,6 @@
+name = "Random Weather"
+version = "1.4.1"
+author = "mirrox1337"
+description = "Picks a new weather at random every few game hours, 40 weather types with seasonal looks."
+library = "librandom_weather.so"
+enabled = true
