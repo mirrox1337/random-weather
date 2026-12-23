@@ -47,6 +47,26 @@ cargo build --release
 Put `mod.toml` and `target/release/librandom_weather.so` in `~/.local/share/PengVIn/mods/random-weather/` and
 start the game. The log is `~/.local/share/PengVIn/mods/.pengvin/logs/random-weather.log`.
 
+## VISE (Luau) version
+
+The same mod as one Luau script for VISE's `vise-luau.asi`: `vise/scripts/random_weather.luau`. Same rules, same
+defaults; it needs no ViceHook.
+
+1. Copy `random_weather.luau` into the `scripts` folder beside `vodka.exe` (or wherever VISE keeps its `scripts`),
+   so you get `scripts/random_weather.luau`. VISE picks it up without a restart.
+2. In the game: VISE menu (F4) → Extensions & Custom Menus → Random Weather. The six settings with options step to
+   the next option each time you press them; the other six are toggles. The three actions are at the top.
+
+Notes use VISE's tip notice, or the game's own hint box where the host has no tip notice. Settings are kept in
+VISE's storage for this script. To remove it, delete the file.
+
+State: passes its test against a stub game with VISE's own `menu_bridge.luau`, run by the official Luau 0.751
+interpreter, but it has **not yet been tried in the game**. Test, from the `vise` folder:
+
+```bash
+sh tests/run.sh <Vodka>/scripts/lib
+```
+
 ## Credits and licence
 
 Facts only, no code: native ids and argument layouts come from PengVIn's native catalogue and ViceHook's native
